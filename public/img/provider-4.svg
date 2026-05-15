@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <circle cx="90" cy="90" r="90" fill="#cce4de"/>
+  <!-- Polo/shirt -->
+  <path d="M28 180 Q28 128 54 114 L90 108 L126 114 Q152 128 152 180Z" fill="#2a5a72"/>
+  <!-- Neck -->
+  <rect x="78" y="97" width="24" height="22" rx="6" fill="#b87850"/>
+  <!-- Head -->
+  <circle cx="90" cy="75" r="43" fill="#b87850"/>
+  <!-- Hair (short, dark) -->
+  <path d="M47 65 Q50 30 90 28 Q130 30 133 65 Q128 48 90 46 Q52 48 47 65Z" fill="#1a0e08"/>
+  <!-- Beard subtle -->
+  <path d="M68 95 Q70 105 90 108 Q110 105 112 95" fill="#8a5830" opacity=".4"/>
+  <!-- Eyes -->
+  <ellipse cx="78" cy="74" rx="7" ry="8" fill="#2a1808"/>
+  <ellipse cx="102" cy="74" rx="7" ry="8" fill="#2a1808"/>
+  <!-- Smile -->
+  <path d="M79 92 Q90 103 101 92" stroke="#7a4820" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Stethoscope -->
+  <path d="M62 128 Q57 150 68 157 Q79 164 84 157" stroke="#444" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <circle cx="84" cy="157" r="7" fill="#444"/>
+</svg>

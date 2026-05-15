@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480">
+  <defs>
+    <linearGradient id="mapbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ddeee9"/>
+      <stop offset="100%" stop-color="#c8e3dc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base map -->
+  <rect width="360" height="480" fill="url(#mapbg)"/>
+
+  <!-- Water/river (Rio Grande suggestion) -->
+  <path d="M0 380 Q60 370 120 375 Q180 380 240 365 Q300 350 360 355" stroke="#98cfd8" stroke-width="14" fill="none"/>
+  <path d="M0 390 Q60 380 120 385 Q180 390 240 375 Q300 360 360 365" stroke="#b8dde5" stroke-width="8" fill="none"/>
+
+  <!-- Grid of streets (light) -->
+  <g stroke="#c0d8d2" stroke-width="1" opacity=".8">
+    <line x1="0" y1="80" x2="360" y2="80"/>
+    <line x1="0" y1="140" x2="360" y2="140"/>
+    <line x1="0" y1="200" x2="360" y2="200"/>
+    <line x1="0" y1="260" x2="360" y2="260"/>
+    <line x1="0" y1="320" x2="360" y2="320"/>
+    <line x1="60" y1="0" x2="60" y2="480"/>
+    <line x1="120" y1="0" x2="120" y2="480"/>
+    <line x1="180" y1="0" x2="180" y2="480"/>
+    <line x1="240" y1="0" x2="240" y2="480"/>
+    <line x1="300" y1="0" x2="300" y2="480"/>
+  </g>
+
+  <!-- Major roads (thicker) -->
+  <g stroke="#a8c8c2" stroke-width="3" fill="none">
+    <path d="M0 110 Q90 105 180 115 Q270 125 360 110"/>
+    <path d="M0 230 L360 230"/>
+    <path d="M130 0 L125 480"/>
+    <path d="M250 0 Q255 120 248 240 Q242 360 245 480"/>
+  </g>
+  <g stroke="#b8d0ca" stroke-width="2" fill="none">
+    <path d="M0 170 Q180 165 360 172"/>
+    <path d="M75 0 L70 480"/>
+    <path d="M190 0 Q192 160 188 480"/>
+  </g>
+
+  <!-- Blocks/buildings (subtle rectangles) -->
+  <g fill="#b8d4ce" opacity=".55">
+    <rect x="62" y="82" width="56" height="55" rx="2"/>
+    <rect x="122" y="82" width="56" height="55" rx="2"/>
+    <rect x="182" y="82" width="56" height="55" rx="2"/>
+    <rect x="62" y="142" width="56" height="55" rx="2"/>
+    <rect x="182" y="142" width="56" height="55" rx="2"/>
+    <rect x="242" y="142" width="56" height="55" rx="2"/>
+    <rect x="62" y="202" width="56" height="55" rx="2"/>
+    <rect x="122" y="202" width="56" height="55" rx="2"/>
+    <rect x="242" y="202" width="56" height="55" rx="2"/>
+    <rect x="62" y="262" width="56" height="55" rx="2"/>
+    <rect x="182" y="262" width="56" height="55" rx="2"/>
+    <rect x="242" y="262" width="56" height="55" rx="2"/>
+  </g>
+
+  <!-- Park/green area -->
+  <ellipse cx="175" cy="185" rx="28" ry="22" fill="#90c5ba" opacity=".6"/>
+
+  <!-- "El Paso" label -->
+  <text x="175" y="336" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#3a7a70" opacity=".8">El Paso</text>
+
+  <!-- Map pins -->
+  <!-- Pin 1: Eastside Rich Beem -->
+  <g transform="translate(248,118)">
+    <circle cx="0" cy="0" r="11" fill="#0f6b5c"/>
+    <circle cx="0" cy="0" r="5" fill="white"/>
+    <path d="M0 11 L0 22" stroke="#0f6b5c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pin 2: Eastside Wedgewood -->
+  <g transform="translate(280,175)">
+    <circle cx="0" cy="0" r="11" fill="#0f6b5c"/>
+    <circle cx="0" cy="0" r="5" fill="white"/>
+    <path d="M0 11 L0 22" stroke="#0f6b5c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pin 3: Eastside Dean Martin -->
+  <g transform="translate(220,235)">
+    <circle cx="0" cy="0" r="11" fill="#0f6b5c"/>
+    <circle cx="0" cy="0" r="5" fill="white"/>
+    <path d="M0 11 L0 22" stroke="#0f6b5c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pin 4: Westside Dew -->
+  <g transform="translate(135,195)">
+    <circle cx="0" cy="0" r="11" fill="#0f6b5c"/>
+    <circle cx="0" cy="0" r="5" fill="white"/>
+    <path d="M0 11 L0 22" stroke="#0f6b5c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Compass rose -->
+  <g transform="translate(318,40)">
+    <circle cx="0" cy="0" r="18" fill="white" opacity=".8"/>
+    <text x="0" y="-5" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#3a7a70">N</text>
+    <path d="M0 -14 L3 -6 L0 -8 L-3 -6 Z" fill="#3a7a70"/>
+    <path d="M0 14 L3 6 L0 8 L-3 6 Z" fill="#9ab8b4"/>
+    <path d="M14 0 L6 3 L8 0 L6 -3 Z" fill="#9ab8b4"/>
+    <path d="M-14 0 L-6 3 L-8 0 L-6 -3 Z" fill="#9ab8b4"/>
+  </g>
+</svg>

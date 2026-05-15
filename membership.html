@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mt. West Family Health Center membership plans — affordable direct primary care with no insurance required. Individual, Family, and Senior plans starting at $49/mo." />
+  <title>Membership Plans | Mt. West Family Health Center</title>
+  <link rel="icon" type="image/png" href="/img/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <style>
+    details { border-bottom: 1px solid var(--border); padding: .875rem 0; }
+    details summary { font-weight: 600; cursor: pointer; font-size: .9375rem; color: var(--text); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    details summary::after { content: '+'; font-size: 1.2rem; color: var(--teal); flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details p { margin-top: .625rem; font-size: .9rem; color: var(--text-mid); line-height: 1.65; }
+  </style>
+</head>
+<body>
+
+  <header class="nav-wrap" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="logo" aria-label="Mt. West Family Health Center">
+        <div class="logo-icon" aria-hidden="true"><img src="/img/icon.png" alt="" width="44" height="44" style="border-radius:8px;display:block;"></div>
+        <div class="logo-text">
+          <span class="logo-name">Mt. West</span>
+          <span class="logo-sub">Family Health Center</span>
+          <span class="logo-doc">V.M. Villalobos, MD &bull; Board Certified Family Physician</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Medical Services
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="services.html#primary-care" role="menuitem">Primary Care</a>
+            <a href="services.html#womens-health" role="menuitem">Women's Health</a>
+            <a href="services.html#pediatrics" role="menuitem">Pediatrics</a>
+            <a href="services.html#chronic-care" role="menuitem">Chronic Care</a>
+            <a href="services.html#wellness" role="menuitem">Wellness &amp; Prevention</a>
+            <a href="services.html#weight-loss" role="menuitem">Weight Loss Program</a>
+          </div>
+        </div>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="membership.html" class="nav-link nav-link--active">Membership</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#schedule" class="btn btn-primary btn-nav">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Schedule Appointment
+        </a>
+        <div class="nav-dropdown nav-phone-dropdown">
+          <button class="nav-phone" aria-haspopup="true" aria-expanded="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.17 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Call Us
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu--right">
+            <a href="tel:9152983607" class="phone-dropdown-item"><span>Rich Beem</span><span>(915) 298-3607</span></a>
+            <a href="tel:9155928500" class="phone-dropdown-item"><span>Wedgewood</span><span>(915) 592-8500</span></a>
+            <a href="tel:9158557680" class="phone-dropdown-item"><span>Dean Martin</span><span>(915) 855-7680</span></a>
+            <a href="tel:9155848124" class="phone-dropdown-item"><span>Westside Dew</span><span>(915) 584-8124</span></a>
+          </div>
+        </div>
+        <button class="hamburger" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="/" class="mobile-nav-link">Home</a>
+      <a href="about.html" class="mobile-nav-link">About</a>
+      <a href="services.html" class="mobile-nav-link">Medical Services</a>
+      <a href="membership.html" class="mobile-nav-link">Membership Plans</a>
+      <a href="providers.html" class="mobile-nav-link">Our Providers</a>
+      <a href="locations.html" class="mobile-nav-link">Locations</a>
+      <div class="mobile-nav-ctas">
+  <p style="font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#6b7280;margin:0 0 .5rem;">Call a Location</p>
+  <a href="tel:9152983607" class="btn btn-outline btn-full" style="justify-content:space-between;font-size:.85rem;"><span>Rich Beem</span><span>(915) 298-3607</span></a>
+  <a href="tel:9155928500" class="btn btn-outline btn-full" style="justify-content:space-between;font-size:.85rem;"><span>Wedgewood</span><span>(915) 592-8500</span></a>
+  <a href="tel:9158557680" class="btn btn-outline btn-full" style="justify-content:space-between;font-size:.85rem;"><span>Dean Martin</span><span>(915) 855-7680</span></a>
+  <a href="tel:9155848124" class="btn btn-outline btn-full" style="justify-content:space-between;font-size:.85rem;"><span>Westside Dew</span><span>(915) 584-8124</span></a>
+  <a href="#schedule" class="btn btn-primary btn-full">Schedule Appointment</a>
+</div>
+    </div>
+  </header>
+
+  <!-- Page hero -->
+  <div class="page-hero">
+    <div class="section-container">
+      <div class="eyebrow">Affordable Care for Everyone</div>
+      <h1 class="page-hero-title">Healthcare Shouldn't Break the Bank.</h1>
+      <p class="page-hero-sub">Our membership program gives you direct access to your trusted provider — no insurance required, no surprise bills.</p>
+    </div>
+  </div>
+
+  <!-- Pricing plans -->
+  <section class="section">
+    <div class="section-container">
+      <div class="eyebrow">Choose Your Plan</div>
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+
+      <div style="max-width: 420px; margin: 0 auto 3rem;">
+
+        <div class="plan-card plan-card--featured">
+          <div class="plan-header">
+            <p class="plan-name">Membership Plan</p>
+            <p class="plan-price">$59<span>/mo</span></p>
+            <p class="plan-tagline">Per adult member</p>
+          </div>
+          <div class="plan-body">
+            <ul class="plan-features">
+              <li>Unlimited office visits</li>
+              <li>Annual wellness exam</li>
+              <li>Labs at member pricing</li>
+              <li>Telehealth access</li>
+              <li>No copays or deductibles</li>
+              <li>Same-day appointment priority</li>
+            </ul>
+            <a href="#schedule" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + Testimonial -->
+  <section class="section" style="background: var(--teal-light, #eef7f5);">
+    <div class="section-container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: start;">
+
+        <!-- FAQ -->
+        <div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
+
+          <details>
+            <summary>Do I need insurance to join?</summary>
+            <p>No. Our membership replaces the need for insurance for primary care visits.</p>
+          </details>
+
+          <details>
+            <summary>Can I keep my insurance and also join?</summary>
+            <p>Absolutely. Many members keep insurance for specialists and emergencies while using membership for day-to-day care.</p>
+          </details>
+
+          <details>
+            <summary>Is there a sign-up fee?</summary>
+            <p>No sign-up fees, no long-term contracts. Cancel anytime.</p>
+          </details>
+
+          <details>
+            <summary>What's not covered?</summary>
+            <p>Specialty referrals, hospital stays, and emergency room visits are not included. We help coordinate those when needed.</p>
+          </details>
+        </div>
+
+        <!-- Testimonial -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="testimonial-quote">"Joining the family plan was the best decision we made. Four kids, unlimited visits — I can't believe how much we've saved."</blockquote>
+          <p class="testimonial-author">— David R., Member</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule CTA -->
+  <section class="cta-banner" id="schedule">
+    <div class="section-container cta-inner">
+      <div class="cta-content">
+        <h2>Ready to get started?</h2>
+        <p>Same-day appointments available. Call or schedule online.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="locations.html" class="btn btn-outline-white btn-lg">View All Locations</a>
+        <a href="/" class="btn btn-white btn-lg">Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-col" style="flex-direction:column;gap:.35rem;">
+  <div class="footer-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.17 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+  <p class="footer-col-title">Call Us</p>
+  <p class="footer-col-val" style="font-size:.78rem;line-height:1.7;"><a href="tel:9152983607" style="color:inherit;display:block;">Rich Beem · (915) 298-3607</a><a href="tel:9155928500" style="color:inherit;display:block;">Wedgewood · (915) 592-8500</a><a href="tel:9158557680" style="color:inherit;display:block;">Dean Martin · (915) 855-7680</a><a href="tel:9155848124" style="color:inherit;display:block;">Westside Dew · (915) 584-8124</a></p>
+</div>
+      <div class="footer-col">
+        <div class="footer-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div><p class="footer-col-title">Schedule Online</p><p class="footer-col-val">It's quick and easy</p></div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div><p class="footer-col-title">Patient Portal</p><p class="footer-col-val">Manage your health</p></div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <div><p class="footer-col-title">Bilingual Staff</p><p class="footer-col-val">English &amp; Español</p></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Mt. West Family Health Center. All Rights Reserved.</p>
+      <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    </div>
+  </footer>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile quick actions">
+    <button class="mb-nav-item" data-action="call-picker">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.17 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>Call Now</span>
+    </button>
+    <a href="#schedule" class="mb-nav-item mb-nav-item--primary">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>Schedule</span>
+    </a>
+    <button class="mb-nav-item" data-action="directions-picker">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Directions</span>
+    </button>
+  </nav>
+
+  <script type="module" src="/src/page.js"></script>
+</body>
+</html>

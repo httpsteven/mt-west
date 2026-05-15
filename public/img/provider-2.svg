@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <circle cx="90" cy="90" r="90" fill="#d8eee9"/>
+  <!-- Scrubs body -->
+  <path d="M25 180 Q25 125 52 112 L90 106 L128 112 Q155 125 155 180Z" fill="#4a8a7a"/>
+  <!-- Neck -->
+  <rect x="78" y="96" width="24" height="22" rx="6" fill="#d4a574"/>
+  <!-- Head -->
+  <circle cx="90" cy="74" r="43" fill="#d4a574"/>
+  <!-- Hair (longer, brown) -->
+  <path d="M47 65 Q48 28 90 26 Q132 28 133 65" fill="#5c3318"/>
+  <path d="M47 65 Q44 95 48 120 L58 120 Q54 95 52 70Z" fill="#5c3318"/>
+  <path d="M133 65 Q136 95 132 120 L122 120 Q126 95 128 70Z" fill="#5c3318"/>
+  <!-- Eyes -->
+  <ellipse cx="78" cy="73" rx="6" ry="7" fill="#3a2010"/>
+  <ellipse cx="102" cy="73" rx="6" ry="7" fill="#3a2010"/>
+  <!-- Smile -->
+  <path d="M79 90 Q90 101 101 90" stroke="#8a5030" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Stethoscope -->
+  <path d="M58 126 Q53 146 63 152 Q73 158 78 152" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="78" cy="152" r="6" fill="#333"/>
+</svg>

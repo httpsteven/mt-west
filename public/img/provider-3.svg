@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <circle cx="90" cy="90" r="90" fill="#e0eeeb"/>
+  <!-- White coat -->
+  <path d="M25 180 Q25 125 52 112 L90 106 L128 112 Q155 125 155 180Z" fill="white"/>
+  <path d="M25 180 Q25 125 52 112 L70 110 L70 180Z" fill="#e8f2f0"/>
+  <path d="M110 110 L110 180 L155 180 Q155 125 128 112Z" fill="#e8f2f0"/>
+  <!-- Scrubs underneath -->
+  <path d="M75 110 L90 106 L105 110 L100 135 L80 135Z" fill="#6a9e92"/>
+  <!-- Neck -->
+  <rect x="79" y="97" width="22" height="20" rx="6" fill="#c8906a"/>
+  <!-- Head -->
+  <circle cx="90" cy="75" r="42" fill="#c8906a"/>
+  <!-- Hair (dark, medium length) -->
+  <path d="M48 66 Q50 28 90 26 Q130 28 132 66" fill="#1a0e08"/>
+  <path d="M48 66 Q46 90 50 108 L60 108 Q56 88 52 68Z" fill="#1a0e08"/>
+  <path d="M132 66 Q134 90 130 108 L120 108 Q124 88 128 68Z" fill="#1a0e08"/>
+  <!-- Eyes -->
+  <ellipse cx="78" cy="74" rx="6" ry="7" fill="#2a1808"/>
+  <ellipse cx="102" cy="74" rx="6" ry="7" fill="#2a1808"/>
+  <!-- Smile -->
+  <path d="M79 91 Q90 102 101 91" stroke="#7a4828" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

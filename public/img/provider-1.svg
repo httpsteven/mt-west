@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <circle cx="90" cy="90" r="90" fill="#c8e6e1"/>
+  <!-- Lab coat body -->
+  <path d="M30 180 Q30 130 55 118 L90 112 L125 118 Q150 130 150 180Z" fill="white"/>
+  <path d="M30 180 Q30 130 55 118 L75 115 L75 180Z" fill="#e8f4f1"/>
+  <path d="M105 115 L105 180 L150 180 Q150 130 125 118Z" fill="#e8f4f1"/>
+  <!-- Shirt/tie -->
+  <path d="M80 118 L90 112 L100 118 L95 140 L85 140Z" fill="#3a6a80"/>
+  <!-- Neck -->
+  <rect x="78" y="98" width="24" height="22" rx="6" fill="#c4956a"/>
+  <!-- Head -->
+  <circle cx="90" cy="76" r="42" fill="#c4956a"/>
+  <!-- Hair -->
+  <path d="M48 68 Q50 30 90 28 Q130 30 132 68 Q128 50 90 48 Q52 50 48 68Z" fill="#2a1808"/>
+  <!-- Eyes -->
+  <ellipse cx="78" cy="75" rx="6" ry="7" fill="#3a2010"/>
+  <ellipse cx="102" cy="75" rx="6" ry="7" fill="#3a2010"/>
+  <!-- Smile -->
+  <path d="M79 92 Q90 102 101 92" stroke="#8a5030" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Stethoscope -->
+  <path d="M60 128 Q55 148 65 155 Q75 162 80 155" stroke="#555" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="80" cy="155" r="6" fill="#555"/>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8ddd7"/>
+      <stop offset="100%" stop-color="#d8efe9"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7bbfb4"/>
+      <stop offset="100%" stop-color="#5a9990"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="700" height="520" fill="url(#sky)"/>
+
+  <!-- Grass -->
+  <ellipse cx="350" cy="490" rx="450" ry="100" fill="url(#grass)"/>
+  <rect x="0" y="430" width="700" height="90" fill="#6aaf9e"/>
+
+  <!-- Trees background -->
+  <ellipse cx="80" cy="280" rx="55" ry="65" fill="#5a9990" opacity=".5"/>
+  <rect x="72" y="330" width="16" height="80" fill="#4a7d74" opacity=".5"/>
+  <ellipse cx="620" cy="260" rx="60" ry="70" fill="#5a9990" opacity=".45"/>
+  <rect x="612" y="310" width="18" height="90" fill="#4a7d74" opacity=".45"/>
+  <ellipse cx="580" cy="290" rx="40" ry="48" fill="#6aaf9e" opacity=".4"/>
+
+  <!-- SENIOR WOMAN (far left) -->
+  <circle cx="110" cy="248" r="34" fill="#d4b896"/>
+  <ellipse cx="110" cy="222" rx="34" ry="20" fill="#c8bdb0"/>
+  <path d="M68 430 Q68 310 88 285 L132 285 Q152 310 152 430Z" fill="#9ebfcc"/>
+  <rect x="97" y="278" width="26" height="28" rx="7" fill="#d4b896"/>
+  <ellipse cx="101" cy="252" rx="5" ry="6" fill="#8a6a40"/>
+  <ellipse cx="119" cy="252" rx="5" ry="6" fill="#8a6a40"/>
+  <path d="M103 268 Q110 276 117 268" stroke="#8a6a40" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- ADULT SON (second left) -->
+  <circle cx="218" cy="238" r="38" fill="#c4956a"/>
+  <ellipse cx="218" cy="210" rx="38" ry="22" fill="#3d2810"/>
+  <path d="M170 430 Q170 305 194 275 L242 275 Q266 305 266 430Z" fill="#4a6a88"/>
+  <rect x="205" y="272" width="28" height="32" rx="8" fill="#c4956a"/>
+  <ellipse cx="207" cy="243" rx="6" ry="7" fill="#7a5030"/>
+  <ellipse cx="229" cy="243" rx="6" ry="7" fill="#7a5030"/>
+  <path d="M209 260 Q218 270 227 260" stroke="#7a5030" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- ADULT DAUGHTER-IN-LAW (center) -->
+  <circle cx="340" cy="230" r="40" fill="#d4a574"/>
+  <ellipse cx="340" cy="202" rx="40" ry="24" fill="#6b3e20"/>
+  <path d="M340 202 Q300 230 295 280 L295 350 Q295 380 310 380" stroke="#6b3e20" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M340 202 Q380 230 385 280 L385 350 Q385 380 370 380" stroke="#6b3e20" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M290 430 Q290 295 318 265 L362 265 Q390 295 390 430Z" fill="#e8c9a8"/>
+  <rect x="327" y="266" width="30" height="34" rx="9" fill="#d4a574"/>
+  <ellipse cx="329" cy="236" rx="6" ry="7" fill="#9a6840"/>
+  <ellipse cx="351" cy="236" rx="6" ry="7" fill="#9a6840"/>
+  <path d="M331 255 Q340 265 349 255" stroke="#9a6840" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- TODDLER GRANDCHILD (center front) -->
+  <circle cx="390" cy="348" r="26" fill="#c4956a"/>
+  <ellipse cx="390" cy="330" rx="26" ry="16" fill="#5c3d1e"/>
+  <path d="M358 430 Q358 388 368 375 L412 375 Q422 388 422 430Z" fill="#88c0b4"/>
+  <rect x="381" y="370" width="18" height="20" rx="5" fill="#c4956a"/>
+  <ellipse cx="384" cy="352" rx="4" ry="5" fill="#8a6040"/>
+  <ellipse cx="396" cy="352" rx="4" ry="5" fill="#8a6040"/>
+  <path d="M385 364 Q390 370 395 364" stroke="#8a6040" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- ADULT MAN right (father) -->
+  <circle cx="510" cy="235" r="42" fill="#b87a50"/>
+  <ellipse cx="510" cy="205" rx="42" ry="26" fill="#2a1808"/>
+  <path d="M455 430 Q455 295 483 265 L537 265 Q565 295 565 430Z" fill="#5a7a60"/>
+  <rect x="496" y="272" width="32" height="36" rx="9" fill="#b87a50"/>
+  <ellipse cx="498" cy="241" rx="7" ry="8" fill="#7a4820"/>
+  <ellipse cx="522" cy="241" rx="7" ry="8" fill="#7a4820"/>
+  <path d="M500 260 Q510 272 520 260" stroke="#7a4820" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- SENIOR MAN (far right) -->
+  <circle cx="608" cy="252" r="36" fill="#c8a880"/>
+  <ellipse cx="608" cy="226" rx="36" ry="22" fill="#c8c0b8"/>
+  <path d="M562 430 Q562 318 584 290 L632 290 Q654 318 654 430Z" fill="#6a8870"/>
+  <rect x="595" y="284" width="28" height="30" rx="8" fill="#c8a880"/>
+  <ellipse cx="598" cy="257" rx="6" ry="7" fill="#8a7050"/>
+  <ellipse cx="618" cy="257" rx="6" ry="7" fill="#8a7050"/>
+  <path d="M600 274 Q608 282 616 274" stroke="#8a7050" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Group arms/connection -->
+  <path d="M152 310 Q184 295 218 300" stroke="#4a6a88" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M565 310 Q585 295 608 308" stroke="#6a8870" stroke-width="18" fill="none" stroke-linecap="round"/>
+</svg>
